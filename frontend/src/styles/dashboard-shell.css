@@ -1,0 +1,54 @@
+/* Ambient page background (reference-style depth + motion) */
+.dashboard-page-shell {
+  position: relative;
+  isolation: isolate;
+}
+
+.dashboard-page-shell::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(ellipse 90% 60% at 10% -10%, rgba(109, 76, 91, 0.14), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 100% 5%, rgba(134, 59, 255, 0.1), transparent 50%),
+    radial-gradient(ellipse 55% 45% at 85% 95%, rgba(109, 76, 91, 0.08), transparent 50%),
+    var(--bg);
+  animation: dashboard-shell-glow 22s ease-in-out infinite alternate;
+}
+
+.dashboard-page-shell > * {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes dashboard-shell-glow {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0.92;
+    transform: scale(1.02);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dashboard-page-shell::before {
+    animation: none;
+  }
+}
+
+.dashboard-home-split {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+@media (max-width: 900px) {
+  .dashboard-home-split {
+    grid-template-columns: 1fr;
+  }
+}
