@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Reimbursement Manager
 
 A full-stack web application designed for seamless corporate expense tracking, automated approvals, and company-wide financial analytics. Built with a bespoke modern SaaS UI design, this platform consolidates receipt OCR, multi-currency handling, and complex approval rules into a single intuitive interface.
@@ -108,3 +109,6 @@ To ensure system stability and an optimal experience, please avoid the following
 
 ## 🎨 UI/UX Note
 The UI has been strictly calibrated for premium SaaS design standards. The login screen utilizes ambient MP4 backgrounds, and the inner dashboards use specific border radiuses (`var(--radius-xl)`), shadow depth scaling, and grid layouts. When contributing to the frontend, always refer to `src/styles/ui.css` for standardized reusable components.
+=======
+# oddoXbailgadi
+>>>>>>> 6d7ea3a48ab369bab17d6654d08522459e916f54
