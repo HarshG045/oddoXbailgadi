@@ -5,7 +5,7 @@
 ![Node.js](https://img.shields.io/badge/Node.js-18%2B-339933?logo=node.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
 ![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?logo=mysql&logoColor=white)
-![License](https://img.shields.io/badge/license-MIT-blue)
+
 
 Reimbursement Manager is a full-stack web app that makes corporate expense management painless. Employees snap a receipt and submit. Managers approve with one click. Admins get the full picture with analytics and custom approval rules.
 
