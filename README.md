@@ -263,6 +263,3 @@ reimbursement-manager/
 
 ---
 
-## 📄 License
-
-MIT
