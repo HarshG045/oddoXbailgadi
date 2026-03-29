@@ -21,8 +21,10 @@ Reimbursement Manager is a full-stack web app that makes corporate expense manag
 - **Track your claims** — watch your expense move through `Draft → Pending → Approved / Rejected` in real time
 
 ### 🧑‍💼 For Managers
-- **One clean queue** — all expenses waiting on you, in one place
-- **Full context inline** — see the description, amount, and attached receipt without leaving the page
+
+- One clean queue — all expenses waiting on you, in one place
+- Full context inline — see the description, amount, and attached receipt without leaving the page
+- Rule-based automation — managers can auto-approve expenses using predefined approval rules
 
 ### 🛡️ For Admins
 - **Manage your team** — add users, assign roles (Admin / Manager / Employee), and map who reports to whom
